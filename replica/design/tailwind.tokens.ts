@@ -11,7 +11,7 @@ export default {
         "speaker-1": c("speaker-1"), "speaker-2": c("speaker-2"),
       },
       fontFamily: { sans: ["var(--font-sans)"] },
-      borderRadius: { sm: "var(--radius-sm)", md: "var(--radius-md)", lg: "var(--radius-lg)" },
+      borderRadius: { pill: "var(--radius-pill)", sm: "var(--radius-sm)", md: "var(--radius-md)", lg: "var(--radius-lg)" },
       boxShadow: { card: "var(--shadow-card)", pop: "var(--shadow-pop)" },
       maxWidth: { content: "720px" },
     },

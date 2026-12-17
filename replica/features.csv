@@ -1,21 +1,21 @@
 feature,area,priority,original,clone,notes
-Live speech-to-text transcript,core,must,yes,no,streaming
-Live translation of transcript,core,must,yes,no,streaming
-One-way mode,core,must,yes,no,
-Two-way conversation mode,core,must,yes,no,
-Transcribe-only mode,core,should,yes,no,
-Language pair picker,core,must,yes,no,
+Live speech-to-text transcript,core,must,yes,partial,"built, untested without a Deepgram key"
+Live translation of transcript,core,must,yes,partial,"built, untested without an Anthropic key"
+One-way mode,core,must,yes,partial,untested live
+Two-way conversation mode,core,must,yes,partial,"multilingual model, no per-speaker language yet"
+Transcribe-only mode,core,should,yes,partial,untested live
+Language pair picker,core,must,yes,yes,"10 languages, plain select"
 Auto language detection,core,should,yes,no,
-Speaker identification,core,should,yes,no,hard
-Session history,history,must,yes,no,
-Export txt/srt/md,history,should,yes,no,
+Speaker identification,core,should,yes,partial,"Deepgram diarization labels S1/S2, no rename"
+Session history,history,must,yes,yes,stored in this browser only
+Export txt/srt/md,history,should,yes,partial,txt only
 Scenario presets,context,should,yes,no,
 Keywords and glossary (max 50),context,should,yes,no,
 Custom AI commands (summary/action items),ai,should,yes,no,
 Auto summary,ai,should,yes,no,
 Accounts and sign in,account,must,yes,no,
 Usage quota and plan,billing,could,yes,no,personal use: simple cap
-Text size and display options,ux,could,yes,no,
+Text size and display options,ux,could,yes,yes,slider on the live screen
 Chrome extension for Meet/Zoom/Teams,integration,skip,yes,no,separate project
 Native iOS/Android apps,platform,skip,yes,no,PWA instead
 Enterprise/event offering,business,skip,yes,no,not needed
