@@ -1,0 +1,21 @@
+feature,area,priority,original,clone,notes
+Live speech-to-text transcript,core,must,yes,no,streaming
+Live translation of transcript,core,must,yes,no,streaming
+One-way mode,core,must,yes,no,
+Two-way conversation mode,core,must,yes,no,
+Transcribe-only mode,core,should,yes,no,
+Language pair picker,core,must,yes,no,
+Auto language detection,core,should,yes,no,
+Speaker identification,core,should,yes,no,hard
+Session history,history,must,yes,no,
+Export txt/srt/md,history,should,yes,no,
+Scenario presets,context,should,yes,no,
+Keywords and glossary (max 50),context,should,yes,no,
+Custom AI commands (summary/action items),ai,should,yes,no,
+Auto summary,ai,should,yes,no,
+Accounts and sign in,account,must,yes,no,
+Usage quota and plan,billing,could,yes,no,personal use: simple cap
+Text size and display options,ux,could,yes,no,
+Chrome extension for Meet/Zoom/Teams,integration,skip,yes,no,separate project
+Native iOS/Android apps,platform,skip,yes,no,PWA instead
+Enterprise/event offering,business,skip,yes,no,not needed
